@@ -1,16 +1,11 @@
-# React + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+This is a React + Vite project styled with Tailwind CSS that demonstrates the fundamental concepts of modern React development.
+📝 Project Overview
+This project consists of several functional components, each focusing on a specific React feature:
+State Management (useState):
+Basic.jsx: Simple string state update for login messages.
+Counter.jsx: Numeric state handling with increment, decrement (with validation), and reset logic.
+Payment.jsx: Boolean-based conditional rendering to toggle between success and failure states.
+Side Effects & API Integration (useEffect):
+Users.jsx: Demonstrates the Component Lifecycle by fetching user data from an external API (fakestoreapi.com) on mount and rendering the list.
+Styling: Uses Tailwind CSS for responsive and utility-first styling.
+Build Tool: Powered by Vite for a fast development environment.
