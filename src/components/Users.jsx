@@ -25,7 +25,7 @@ function Users() {
     <div>
         {
             users.map(data => (
-                <p>{data.username}</p>
+                <p key={data.id}>{data.username}</p>
             ))
         }
     </div>

@@ -5,10 +5,12 @@ function Counter() {
 
     const increment = () => {
         setCount(count + 1);
+        // this method also better : setCount(prev => prev + 1)
     }
 
     const decrement = () => {
         setCount(count - 1);
+        // this method also better : setCount(prev => prev - 1)
     }
 
     const reset = () => {
